@@ -3,6 +3,11 @@
 ## Introduction 
 
 ## Team 
+### Jowin Yien 
+### Theodore 
+### Sean Lim 
+### Christine Duan 
+### Bayu
 
 ## Domain / Problem Space
 
