@@ -1,6 +1,7 @@
 # Project Proposal 
 
 ## Introduction 
+Throughout this semester, we hope to gain more insight on how we can raise awareness for people suffering from chronic pain. By allowing communities to develop empathy, we will be able to encourage chronically ill persons to have more confidence to talk about their conditions, as well as educate the non-sufferers on visualising the pain that chronically ill people are suffering, therefore reducing stigmatization and increasing empathy towards chronically ill people. 
 
 ## Team 
 ### Jowin Yien 
