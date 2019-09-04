@@ -133,7 +133,7 @@ In order to break the cycle that is caused by internalised stigma, there will be
 * Members with chronic pain could provide first-hand experience for domain research and generating solutions
 * Members are motivated by the domain so that would put maximum effort to finish the tasks
 
-####Strengths around the project concept 
+#### Strengths around the project concept 
 * Unnoticed audience
 * The target audience who needs help haven’t been cared much in the domain
 * Uncommon similar solution
