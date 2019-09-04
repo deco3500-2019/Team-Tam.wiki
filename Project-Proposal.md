@@ -144,34 +144,34 @@ In order to break the cycle that is caused by internalised stigma, there will be
 * Reduce awkwardness and anxiety of patient
 
 
-Challenges
-Challenges and constraints within the team 
-Time planning 
-Team members all have different time table so it’s difficult to always work together
-Keep contacting online with any questions and conduct group meeting when all the members are free
-Resource limitation 
-Unable to find too many academic papers in recent years but in 10 or more years ago
-Use the content carefully, avoid using data that could be affected by time
-Try to find more recent articles to support
-User sensitivity
-Target audience with mental health issues are always sensitive especially when talking about their own problems
-Use considered words when talking to them but not exaggerated to protect their self-esteem
-Interviewing & testing 
-Difficult to find and interview people suffering from chronic pain as it’s invisible and also they might be self-abased to tell it in case of internalized stigma
-Ask friends who have chronic pain, find related organizations, and maybe put up some posters
-Generate online surveys so that people with chronic pain are able to answer questions in anonymous 
-Be careful with framing the interview questions, avoid using sensitive words
+### Challenges
+#### Challenges and constraints within the team 
+* Time planning 
+* Team members all have different time table so it’s difficult to always work together
+* Keep contacting online with any questions and conduct group meeting when all the members are free
+* Resource limitation 
+* Unable to find too many academic papers in recent years but in 10 or more years ago
+* Use the content carefully, avoid using data that could be affected by time
+* Try to find more recent articles to support
+* User sensitivity
+* Target audience with mental health issues are always sensitive especially when talking about their own problems
+* Use considered words when talking to them but not exaggerated to protect their self-esteem
+* Interviewing & testing 
+* Difficult to find and interview people suffering from chronic pain as it’s invisible and also they might be self-abased to tell it in case of internalized stigma
+* Ask friends who have chronic pain, find related organizations, and maybe put up some posters
+* Generate online surveys so that people with chronic pain are able to answer questions in anonymous 
+* Be careful with framing the interview questions, avoid using sensitive words
 
-Challenges around the project
-User sensitivity
-To let the patients accept others care comfortably
-Generate encourage system to open their mind
-Public empathy
-Way to get the public to empathize with chronic pain
-To show how chronic pain happens how it feels and how bad it cause when patients are dismissed
-Make people feel similar pain to generate empathy (by using examples, like what do you feel when you...)
+#### Challenges around the project
+* User sensitivity
+* To let the patients accept others care comfortably
+* Generate encourage system to open their mind
+* Public empathy
+* Way to get the public to empathize with chronic pain
+* To show how chronic pain happens how it feels and how bad it cause when patients are dismissed
+* Make people feel similar pain to generate empathy (by using examples, like what do you feel when you...)
 
-Options
+### Options
 opportunities and risks - symmetric
 what we really want here is clarity on our options and choices that are implied by those opportunity / risk pairings. Typical questions here would include:
 Opportunities/Risks: What opportunities present themselves? What risks arise from with those opportunities? What opportunities arise from those apparent risks?
