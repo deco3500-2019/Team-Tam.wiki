@@ -108,40 +108,40 @@ In order to break the cycle that is caused by internalised stigma, there will be
 ## Plan of Work
 
 ## SCORE Analysis
-Strengths
-Strengths within the team
-Technical support and usage for product building
-Group of IT students with high awareness of using technology 
-Offering different perspective 
-Group of international students with different backgrounds that able to come up with plenty of ideas within different aspect
-Offering different skill sets 
-Members in different majors that experienced in different skills to help with the product
-Documentation and word checking
-User interface and graphic design
-HCI design
-User testing
-Programming for high-fidelity prototype
-Database design for user information
-Experienced in both designing and developing software and products
-Familiar with the design and development processes 
-Proactive and friendly working attitude
-Able to deliver works in time
-Can work together easily
-Open to ideas
-Divergent thinking on different aspects of domain
-First-hand experience with project domain
-Members with chronic pain could provide first-hand experience for domain research and generating solutions
-Members are motivated by the domain so that would put maximum effort to finish the tasks
+### Strengths
+#### Strengths within the team
+* Technical support and usage for product building
+* Group of IT students with high awareness of using technology 
+* Offering different perspective 
+* Group of international students with different backgrounds that able to come up with plenty of ideas within different aspect
+* Offering different skill sets 
+* Members in different majors that experienced in different skills to help with the product
+* Documentation and word checking
+* User interface and graphic design
+* HCI design
+* User testing
+* Programming for high-fidelity prototype
+* Database design for user information
+* Experienced in both designing and developing software and products
+* Familiar with the design and development processes 
+* Proactive and friendly working attitude
+* Able to deliver works in time
+* Can work together easily
+* Open to ideas
+* Divergent thinking on different aspects of domain
+* First-hand experience with project domain
+* Members with chronic pain could provide first-hand experience for domain research and generating solutions
+* Members are motivated by the domain so that would put maximum effort to finish the tasks
 
-Strengths around the project concept 
-Unnoticed audience
-The target audience who needs help haven’t been cared much in the domain
-Uncommon similar solution
-Popularize of common disease
-Able to let more people pay attention to the physical disease (chronic pain) and therefore help relieve patient’s mental disease (internalized stigma) 
-Let people know what to do if getting physical disease to reduce the possibility of mental disease
-Visualise disease
-Reduce awkwardness and anxiety of patient
+####Strengths around the project concept 
+* Unnoticed audience
+* The target audience who needs help haven’t been cared much in the domain
+* Uncommon similar solution
+* Popularize of common disease
+* Able to let more people pay attention to the physical disease (chronic pain) and therefore help relieve patient’s mental disease (internalized stigma) 
+* Let people know what to do if getting physical disease to reduce the possibility of mental disease
+* Visualise disease
+* Reduce awkwardness and anxiety of patient
 
 
 Challenges
