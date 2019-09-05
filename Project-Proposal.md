@@ -145,8 +145,8 @@ Interview Plan Part 2 (About Wearable and app)
 - Unity 
 - Testing specific functions based on feedback
 
-
 **Evaluation**
+
 Gathering feedback through interview questions and think-aloud from both sufferers and non-sufferers for prototype that can be used for the next iteration
 
 ### Iteration & Evaluation (Week 11 & 12) 
