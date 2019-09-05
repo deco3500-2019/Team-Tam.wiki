@@ -59,9 +59,9 @@ Throughout this semester, we hope to gain more insight on how we can raise aware
 * Time management 
 
 **Aspirations for the project**
-Throughout this semester, I would like to improve my communication skills with a diverse group of people, that way I can learn to work with them more efficiently. Knowing that each of us have our own weaknesses and struggles spurs me on to help them when they are in need. However, I do not have the tendency to help them. In light of that, I would love to see how I can use my ability to assist them when they are in need.
+Throughout this semester, I would like to improve my communication skills with a diverse group of people, that way I can learn to work with them more efficiently. Knowing that each of us has our own weaknesses and struggles spur me on to help them when they are in need. However, I do not have a tendency to help them. In light of that, I would love to see how I can use my ability to assist them when they are in need.
 
-Software skills has always been a weakness for me, as I am still learning to improve my software skills. Having the opportunity to develop a prototype and to improve my software skills will be ideal for me.
+Software skills have always been a weakness for me, as I am still learning to improve my software skills. Having the opportunity to develop a prototype and to improve my software skills will be ideal for me.
 
 ### Christine Duan 
 **Strengths**
