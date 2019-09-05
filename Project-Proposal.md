@@ -298,3 +298,24 @@ People who are not user, may feel there is a need to start a conversation with u
 However 
 there can be user that feel uncomfortable knowing others get notified about the pain
 People who are not user that still have stigma who will ignore user that having pain
+
+## References 
+[1]	L. Gormsen, R. Rosenberg, F. W. Bach, and T. S. Jensen, “Depression, anxiety, health-related quality of life and pain in patients with chronic fibromyalgia and neuropathic pain,” Eur. J. Pain, vol. 14, no. 2, pp. 127.e1-127.e8, 2010.
+
+[2]	O. C. Waugh, D. G. Byrne, and M. K. Nicholas, “Internalized Stigma in People Living With Chronic Pain,” J. Pain, vol. 15, no. 5, pp. 550.e1-550.e10, May 2014.
+
+[3]	“Correlates and consequences of internalized stigma for people living with mental illness: A systematic review and meta-analysis | Elsevier Enhanced Reader.” [Online]. Available: https://reader.elsevier.com/reader/sd/pii/S0277953610006945?token=375AB9B52AC13D599A6D5DB5DA4DA9417E728A8424C0893C4B453904A5B3157919F73D7C7032F27E2F2B4427EB14677D. [Accessed: 04-Sep-2019].
+
+[4]	G. Joachim and S. Acorn, “Stigma of visible and invisible chronic conditions,” J. Adv. Nurs., vol. 32, no. 1, pp. 243–248, 2000.
+
+[5]	B. J. Antle, “Factors Associated with Self-Worth in Young People with Physical Disabilities,” Health Soc. Work, vol. 29, no. 3, pp. 167–175, Aug. 2004.
+
+[6]	“Stigma Experienced by People with Nonspecific Chronic Low Back Pain: A Qualitative Study | Pain Medicine | Oxford Academic.” [Online]. Available: https://academic.oup.com/painmedicine/article/10/1/143/1834374. [Accessed: 05-Sep-2019].
+
+[7]	“Emerging adults with chronic pain face stigma,” https://www.apa.org. [Online]. Available: https://www.apa.org/gradpsych/2013/11/chronic-pain. [Accessed: 30-Aug-2019].
+
+[8]	N. C. Stommen, J. A. Verbunt, and M. E. Goossens, “Future goals of adolescents and young adults with chronic musculoskeletal pain,” Eur. J. Pain, vol. 20, no. 4, pp. 564–572, 2016.
+
+[9]	“Stigmatization of Patients with Chronic Pain: The Extinction of Empathy | Pain Medicine | Oxford Academic.” [Online]. Available: https://academic.oup.com/painmedicine/article/12/11/1637/1872879. [Accessed: 05-Sep-2019].
+
+
