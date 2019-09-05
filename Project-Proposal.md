@@ -60,9 +60,10 @@ Throughout this semester, we hope to gain more insight on how we can raise aware
 
 **Aspirations for the project**
 
-Throughout this semester, I would like to improve my communication skills with a diverse group of people, that way I can learn to work with them more efficiently. Knowing that each of us has our own weaknesses and struggles spur me on to help them when they are in need. However, I do not have a tendency to help them. In light of that, I would love to see how I can use my ability to assist them when they are in need.
-
-Software skills have always been a weakness for me, as I am still learning to improve my software skills. Having the opportunity to develop a prototype and to improve my software skills will be ideal for me.
+* Gain more skills on prototyping and user testing during the project
+* Improve writing and documenting skills
+* Improve communication skills with people (In terms of gathering data)
+* Learning to apply HCI knowledge in our project
 
 ### Christine Duan 
 **Strengths**
@@ -107,7 +108,7 @@ The targeted audience will be young adults aged 18 - 25 as they are the group th
 In order to break the cycle that is caused by internalised stigma, there will be a focus on two aspects (as depicted in Figure X). The team will abstain from proposing a solution or exploring the space in the lower half (mental health and physical rehabilitation) as the team has little to no professional knowledge or skill to address those areas. 
 
 ## Plan of Work
- Initial Requirements & Design (Week 8) 
+###Initial Requirements & Design (Week 8) 
 
 Interview Plan
 display posters recruiting people with chronic pain for interview
@@ -122,9 +123,11 @@ Giving chronic pain sufferers a notebook to write down how they feel about chron
 
 Initial Proposed Solution (Wearable Device)
 This is the initial proposed solution. However, we might be looking into different options that might be more feasible in the long run.
+
 - Interviews on how wearable might help sufferers to reach out to people
 
 Prototype Plan (Wearable)
+
 - Evaluate that tech, whether it can be used
 - Using wireframe, paper prototype for the first phase.
 
@@ -134,8 +137,9 @@ Initial plan: Connecting wearable device through app. An app that detects where 
 Interview Plan Part 2 (About Wearable and app)
 - Gathering feedback for Week 10
 
-Prototype & Evaluation (Week 10)
+###Prototype & Evaluation (Week 10)
 **Prototype**
+
 - Might be looking into Arduino for our wearable device
 - Unity 
 - Testing specific functions based on feedback
@@ -143,12 +147,14 @@ Prototype & Evaluation (Week 10)
 **Evaluation**
 Gathering feedback through interview questions and think-aloud from both sufferers and non-sufferers for prototype that can be used for the next iteration
 
-Iteration & Evaluation (Week 11 & 12) 
+###Iteration & Evaluation (Week 11 & 12) 
+
 - Results gathered from week 10 will be a use for the final prototype
 - Promotional Material
 
 
-Final Prototype (Week 13)
+###Final Prototype (Week 13)
+
 - Development of Final prototype
 - Gathering Feedbacks that can be used for future iteration
 
