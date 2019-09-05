@@ -108,7 +108,7 @@ The targeted audience will be young adults aged 18 - 25 as they are the group th
 In order to break the cycle that is caused by internalised stigma, there will be a focus on two aspects (as depicted in Figure X). The team will abstain from proposing a solution or exploring the space in the lower half (mental health and physical rehabilitation) as the team has little to no professional knowledge or skill to address those areas. 
 
 ## Plan of Work
-###Initial Requirements & Design (Week 8) 
+### Initial Requirements & Design (Week 8) 
 
 Interview Plan
 display posters recruiting people with chronic pain for interview
@@ -137,7 +137,8 @@ Initial plan: Connecting wearable device through app. An app that detects where 
 Interview Plan Part 2 (About Wearable and app)
 - Gathering feedback for Week 10
 
-###Prototype & Evaluation (Week 10)
+### Prototype & Evaluation (Week 10)
+
 **Prototype**
 
 - Might be looking into Arduino for our wearable device
@@ -147,13 +148,13 @@ Interview Plan Part 2 (About Wearable and app)
 **Evaluation**
 Gathering feedback through interview questions and think-aloud from both sufferers and non-sufferers for prototype that can be used for the next iteration
 
-###Iteration & Evaluation (Week 11 & 12) 
+### Iteration & Evaluation (Week 11 & 12) 
 
 - Results gathered from week 10 will be a use for the final prototype
 - Promotional Material
 
 
-###Final Prototype (Week 13)
+### Final Prototype (Week 13)
 
 - Development of Final prototype
 - Gathering Feedbacks that can be used for future iteration
