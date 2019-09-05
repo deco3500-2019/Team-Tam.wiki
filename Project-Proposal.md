@@ -98,6 +98,21 @@ Software skills has always been a weakness for me, as I am still learning to imp
 * To prove to myself that I am capable of doing things I want to achieve 
 
 ## Domain / Problem Space
+Chronic pains and mental health related issues are usually correlated. People who struggle with chronic pain usually suffer from mental illness such as depression or anxiety [1]. Through a study conducted by The National University of Australia, it has been found out that 38% of people who are struggling with chronic pain face stigma about one’s self  which is a major contributor to mental illness[2]. Self perceived stigma or Internalized Stigma is defined as “A process in the sociocultural context where it could be characterized by the negative feelings about oneself, maladaptive behavior, transformation of identity or endorsing stereotypes as a result of an individual’s experiences or negative social reactions because of their condition” [3]. 
+
+The study identified that internalized stigma can be caused by several factors such as the feeling of estrangement or isolation or unhealthy perception of others and these factors has a direct impact on the mental health of the affected parties. In addition, these factors are part of a cycle as illustrated in Figure 1 [1].
+ 
+Figure 1: Internalized Stigma Cycle
+
+Feeling of isolation can be triggered by people who suffer from chronic pain themselves because of how they perceive their condition. According to a study conducted by The University of British Columbia, there are risks as laid out in Figure 2 in which disclosure of an affected person’s chronic condition could pose, such as rejection, stigmatization, inability to handle the reactions of other people, as well as losing their self control [4]. These perceived risks pose difficulties on deciding if they should disclose their condition which in turn causes them to be isolated from communities.  
+
+
+Figure 2: Mind map of the stigmatization between invisible and visible chronic conditions
+
+Isolation of the affected person can also be caused by how others view their condition. As chronic pain is subjective and cannot be seen, experiences by affected person are often invalidated or brushed off by others [1]. In addition, the invisibility of chronic pain could also lead people to accuse affected parties to be malingering which would inevitably isolate them further. 
+
+As mentioned previously, these factors has a direct impact on the mental health of the affected parties. According to a survey of 85 young people with disabilities, “adolescents with spina bifida had lower self esteem scores if they perceived that others considered them disabled.” [5]. Lower self esteem also reduces the affected parties’ belief that they are able to carry out activities despite their pain and their motivation to seek professional care [1][6].  
+
 
 ## Design Opportunity
 
