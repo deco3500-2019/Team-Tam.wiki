@@ -106,6 +106,55 @@ The targeted audience will be young adults aged 18 - 25 as they are the group th
 In order to break the cycle that is caused by internalised stigma, there will be a focus on two aspects (as depicted in Figure X). The team will abstain from proposing a solution or exploring the space in the lower half (mental health and physical rehabilitation) as the team has little to no professional knowledge or skill to address those areas. 
 
 ## Plan of Work
+ Initial Requirements & Design (Week 8) 
+
+Interview Plan
+display posters recruiting people with chronic pain for interview
+Interviewing friends or peers who are suffering from chronic pain (Observing their expressions)
+Interviewing non-sufferers 
+- Understand how they view chronically ill people
+- 
+- Work-life experience, how does chronically ill people affect them (societal burden)
+
+Diary Method
+Giving chronic pain sufferers a notebook to write down how they feel about chronic pain. (If they are sensitive about it)
+
+
+Initial Proposed Solution (Wearable Device)
+This is the initial proposed solution. However, we might be looking into different options that might be more feasible in the long run.
+Interviews on how wearable might help sufferers to reach out to people
+
+Prototype Plan (Wearable)
+Evaluate that tech, whether it can be used
+Using wireframe, paper prototype for the first phase.
+
+Prototype Plan(App)
+Initial plan: Connecting wearable device through app. An app that detects where in your body you feel the pain.
+
+
+
+
+Interview Plan Part 2 (About Wearable and app)
+gathering feedback for Week 10
+
+ Prototype & Evaluation (Week 10)
+Prototype
+Might be looking into Arduino for our wearable device
+Unity 
+Testing specific functions based on feedback
+
+Evaluation
+Gathering feedback through interview questions and think-aloud from both sufferers and non sufferers for prototype that can be used for the next iteration
+
+Iteration & Evaluation (Week 11 & 12) 
+Results gathered from week 10 will be a use for the final prototype
+Promotional Material
+
+
+Final Prototype (Week 13)
+Development of Final prototype
+Gathering Feedbacks that can be use for future iteration
+
 
 ## SCORE Analysis
 ### Strengths
