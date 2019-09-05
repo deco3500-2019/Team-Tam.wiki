@@ -264,40 +264,23 @@ Gathering feedback through interview questions and think-aloud from both suffere
 * Make people feel similar pain to generate empathy (by using examples, like what do you feel when you...)
 
 ### Options
-opportunities and risks - symmetric
-what we really want here is clarity on our options and choices that are implied by those opportunity / risk pairings. Typical questions here would include:
-Opportunities/Risks: What opportunities present themselves? What risks arise from with those opportunities? What opportunities arise from those apparent risks?
-Options: What are our options in relation to those opportunities and risks? How can we act on those options? How should we prioritise those options and actions?
-The responses here should help us identify the reasons for the change, the priorities for the change-roadmap, and external project-risks arising directly from those opportunities.
-Deliverables would include: strategy-scenarios; opportunity / risk trade-off register.
-● Options - what opportunities & risks exist in the project concept, project workload or approach, team dynamics. Every opportunity is a risk, and every risk is an opportunity. 
+#### Opportunities 
+* A domain that is not well explored
+* The possibility of raising awareness
+* Be able to enhance the life of people with chronic pain
+* Chance to raise awareness of chronic pain
 
-	Opportunities :
-A domain that is not well explored
-The possibility of raising awareness
-Be able to enhance the life of people with chronic pain
-Chance to raise awareness of chronic pain
+#### Risk 
+* The domain is sensitive which means steps of development has to be taken cautiously 
+* Social effects if user interpret the product in an unexpected manner
 
-	Risk :
-The domain is sensitive which means steps of development has to be taken cautiously 
-Social effects if user interpret the product in an unexpected manner
 
-Responses
-how we hope or expect or fear that the real-world would respond to our choice of strategy or tactics: returns, rewards, responses or regulations, for example. Typical questions here would include:
-Responses: What responses would we expect from other stakeholders? from customers? competitors? providers? partners?
-Regulations: What regulations might arise in response to our strategy? What would be the impacts of new or upcoming legislation?
-Returns / Rewards: What is the business-value or business-implication of each opportunity and risk?
-The ideas and information we glean from this dimension should help us identify the business-case (if any) for the change, and the external risks impinging indirectly on the opportunities.
-Deliverables would include: business case(s); opportunities / risks register; risk-mitigation scenarios.
-
-● Responses - how others might respond to the project
-
-User might feel cared for that they can “notify” others of their pain
-User can feel more connected to their surroundings
-People who are not user, may feel there is a need to start a conversation with user about their pain
-However 
-there can be user that feel uncomfortable knowing others get notified about the pain
-People who are not user that still have stigma who will ignore user that having pain
+### Responses
+* User might feel cared for that they can “notify” others of their pain
+* User can feel more connected to their surroundings
+* People who are not user, may feel there is a need to start a conversation with user about their pain
+* User who feel uncomfortable knowing others get notified about the pain
+* People who are not user that still have stigma who will ignore user that having pain
 
 ## References 
 [1]	L. Gormsen, R. Rosenberg, F. W. Bach, and T. S. Jensen, “Depression, anxiety, health-related quality of life and pain in patients with chronic fibromyalgia and neuropathic pain,” Eur. J. Pain, vol. 14, no. 2, pp. 127.e1-127.e8, 2010.
