@@ -98,24 +98,6 @@ Software skills has always been a weakness for me, as I am still learning to imp
 * To prove to myself that I am capable of doing things I want to achieve 
 
 ## Domain / Problem Space
-Chronic pains and mental health related issues are usually correlated. People who struggle with chronic pain usually suffer from mental illness such as depression or anxiety [1]. Through a study conducted by The National University of Australia, it has been found out that 38% of people who are struggling with chronic pain face stigma about one’s self  which is a major contributor to mental illness[2]. Self perceived stigma or Internalized Stigma is defined as “A process in the sociocultural context where it could be characterized by the negative feelings about oneself, maladaptive behavior, transformation of identity or endorsing stereotypes as a result of an individual’s experiences or negative social reactions because of their condition” [3]. 
-
-The study identified that internalized stigma can be caused by several factors such as the feeling of estrangement or isolation or unhealthy perception of others and these factors has a direct impact on the mental health of the affected parties. In addition, these factors are part of a cycle as illustrated in Figure 1 [1].
-
-<img width="340" alt="Screen Shot 2019-09-04 at 2 58 15 PM" src="https://user-images.githubusercontent.com/22064347/64311189-84dcc780-cfe6-11e9-9cfa-c8dedfb77f88.png">
-
-Figure 1: Internalized Stigma Cycle
-
-Feeling of isolation can be triggered by people who suffer from chronic pain themselves because of how they perceive their condition. According to a study conducted by The University of British Columbia, there are risks as laid out in Figure 2 in which disclosure of an affected person’s chronic condition could pose, such as rejection, stigmatization, inability to handle the reactions of other people, as well as losing their self control [4]. These perceived risks pose difficulties on deciding if they should disclose their condition which in turn causes them to be isolated from communities.  
-
-<img width="463" alt="Screen Shot 2019-09-05 at 2 10 26 PM" src="https://user-images.githubusercontent.com/22064347/64311294-f87ed480-cfe6-11e9-9f49-ac12e2c9c1b9.png">
-
-Figure 2: Mind map of the stigmatization between invisible and visible chronic conditions
-
-Isolation of the affected person can also be caused by how others view their condition. As chronic pain is subjective and cannot be seen, experiences by affected person are often invalidated or brushed off by others [1]. In addition, the invisibility of chronic pain could also lead people to accuse affected parties to be malingering which would inevitably isolate them further. 
-
-As mentioned previously, these factors has a direct impact on the mental health of the affected parties. According to a survey of 85 young people with disabilities, “adolescents with spina bifida had lower self esteem scores if they perceived that others considered them disabled.” [5]. Lower self esteem also reduces the affected parties’ belief that they are able to carry out activities despite their pain and their motivation to seek professional care [1][6].  
-
 
 ## Design Opportunity
 
@@ -131,7 +113,6 @@ display posters recruiting people with chronic pain for interview
 Interviewing friends or peers who are suffering from chronic pain (Observing their expressions)
 Interviewing non-sufferers 
 - Understand how they view chronically ill people
-- 
 - Work-life experience, how does chronically ill people affect them (societal burden)
 
 Diary Method
@@ -140,38 +121,35 @@ Giving chronic pain sufferers a notebook to write down how they feel about chron
 
 Initial Proposed Solution (Wearable Device)
 This is the initial proposed solution. However, we might be looking into different options that might be more feasible in the long run.
-Interviews on how wearable might help sufferers to reach out to people
+- Interviews on how wearable might help sufferers to reach out to people
 
 Prototype Plan (Wearable)
-Evaluate that tech, whether it can be used
-Using wireframe, paper prototype for the first phase.
+- Evaluate that tech, whether it can be used
+- Using wireframe, paper prototype for the first phase.
 
 Prototype Plan(App)
 Initial plan: Connecting wearable device through app. An app that detects where in your body you feel the pain.
 
-
-
-
 Interview Plan Part 2 (About Wearable and app)
-gathering feedback for Week 10
+- Gathering feedback for Week 10
 
- Prototype & Evaluation (Week 10)
-Prototype
-Might be looking into Arduino for our wearable device
-Unity 
-Testing specific functions based on feedback
+Prototype & Evaluation (Week 10)
+**Prototype**
+- Might be looking into Arduino for our wearable device
+- Unity 
+- Testing specific functions based on feedback
 
-Evaluation
-Gathering feedback through interview questions and think-aloud from both sufferers and non sufferers for prototype that can be used for the next iteration
+**Evaluation**
+Gathering feedback through interview questions and think-aloud from both sufferers and non-sufferers for prototype that can be used for the next iteration
 
 Iteration & Evaluation (Week 11 & 12) 
-Results gathered from week 10 will be a use for the final prototype
-Promotional Material
+- Results gathered from week 10 will be a use for the final prototype
+- Promotional Material
 
 
 Final Prototype (Week 13)
-Development of Final prototype
-Gathering Feedbacks that can be use for future iteration
+- Development of Final prototype
+- Gathering Feedbacks that can be used for future iteration
 
 
 ## SCORE Analysis
