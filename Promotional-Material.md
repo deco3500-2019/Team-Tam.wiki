@@ -10,9 +10,11 @@ Broadcasting nature that micro-blogging inherits from the blog paradigm makes it
 
 Studies suggested that some people may express their true selves more freely on online platforms rather than face-to-face interaction. Researchers suggested that people who are socially anxious may find it easier to express their true selves online as usually these traits act as a barrier to relationship formation in the offline world. 
 
-After doing thorough research, we decided to interview people who are currently struggling with chronic pain.  Based on the interviews, we found out that interviewees prefer either a wearable device or using an online platform. What struck us the most was when one of the interviewees said that it was embarrassing if people were to keep constantly checking her pain level. The interviewee stated that she prefers some privacy and it is better for her to share her information on an online platform. Upon further consideration, We decided to put more emphasis on the research and taking the feedbacks from the interviews. We choose to work on a mobile app instead.
+After doing thorough research, we decided to interview people who are currently struggling with chronic pain.  Based on the interviews, we found out that interviewees prefer either a wearable device or using an online platform. What struck us the most was when one of the interviewees said that it was embarrassing if people were to keep constantly checking her pain level. The interviewee stated that she prefers some privacy and it is better for her to share her information on an online platform. Upon further consideration, We decided to put more emphasis on the research and taking the feedback from the interviews. We choose to work on a mobile app instead.
 
 Interview Questions : https://github.com/deco3500-2019/Team-Tam/blob/master/Interview%20Questions.docx
 
 ## Requirements Gathering
-We have created a prototype using marvel app, our team proceeded to conduct user testing. The plan was to obtain feedback from the prototype and incoporate changes to our final design.
+We have created a prototype using the marvel app, our team proceeded to conduct user testing. The plan was to obtain feedback from the prototype and incoporate changes to our final design. We have created two prototypes, one for the sufferers and the other for the non-sufferers.
+
+[!Non-Sufferers Prototype](https://imgur.com/kkorgCK.png)
