@@ -17,6 +17,7 @@ Interview Questions : https://github.com/deco3500-2019/Team-Tam/blob/master/Inte
 ## Requirements Gathering
 We have created a prototype using the marvel app, our team proceeded to conduct user testing. The plan was to obtain feedback from the prototype and incoporate changes to our final design. We have created two prototypes, one for the sufferers and the other for the non-sufferers.
 
-Non-Sufferers Prototype
-![Non-Sufferers Prototype](https://imgur.com/kkorgCK.png)
-![Non-Sufferers Prototype](https://imgur.com/2eggfNI.png)
+Non-Sufferers Prototyping Screen
+![Non-Sufferers Prototype](https://imgur.com/0lORRNs.png)
+Sufferers Prototyping Screen 
+![Sufferers Prototype](https://imgur.com/mcXRgUX.png)
