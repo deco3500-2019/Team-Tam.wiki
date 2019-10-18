@@ -19,5 +19,6 @@ We have created a prototype using the marvel app, our team proceeded to conduct 
 
 Non-Sufferers Prototyping Screen
 ![Non-Sufferers Prototype](https://imgur.com/0lORRNs.png)
+
 Sufferers Prototyping Screen 
 ![Sufferers Prototype](https://imgur.com/mcXRgUX.png)
