@@ -25,3 +25,14 @@ Sufferers Prototyping Screen
 
 ![Sufferers Prototype](https://imgur.com/mcXRgUX.png)
 
+User testing on marvel prototype
+We conducted user testing using marvel app and gathered the following feedback. The prototyping screen for the sufferers side and the non-sufferers side is inconsistent as we are putting more emphasise on the functionality rather than the aesthetic side of the prototype. We decided to get 1 person from the sufferer and the non-sufferers side to test to do a think-aloud test. After-which, we got them to answer a few questions.
+This is their feedback :
+Sufferer 
+- Having the option to make their profile private because they might be sensitive when it comes sharing their pain to a stranger
+- Having a group function where both sufferers and non-sufferers to communicate together instead of waiting for their buddy to reply(Non-sufferers).
+
+Non-Sufferer 
+- Purpose of the prototype was unclear to the user
+- Narrowing it down for specific body parts for pain analysis or zooming it in so that it will be clearer for non-sufferers to view where the pain is. (Zooming in, Search Button)
+
