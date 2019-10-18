@@ -15,10 +15,13 @@ After doing thorough research, we decided to interview people who are currently 
 Interview Questions : https://github.com/deco3500-2019/Team-Tam/blob/master/Interview%20Questions.docx
 
 ## Requirements Gathering
-We have created a prototype using the marvel app, our team proceeded to conduct user testing. The plan was to obtain feedback from the prototype and incoporate changes to our final design. We have created two prototypes, one for the sufferers and the other for the non-sufferers.
+We have created a prototype using the marvel app, our team proceeded to conduct user testing. The plan was to obtain feedback from the prototype and incorporate changes to our final design. We have created two prototypes, one for the sufferers and the other for the non-sufferers.
 
 Non-Sufferers Prototyping Screen
+
 ![Non-Sufferers Prototype](https://imgur.com/0lORRNs.png)
 
 Sufferers Prototyping Screen 
+
 ![Sufferers Prototype](https://imgur.com/mcXRgUX.png)
+
