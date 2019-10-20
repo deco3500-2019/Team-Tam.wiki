@@ -1,4 +1,4 @@
-# Project Summary 
+****# Project Summary 
 The aim of our project is to assist people suffering from chronic pain to be seen and heard, as well as reduce stigma by raising awareness. Stigmatisation is defined as a process by which the reactions of a community disregard a person’s identity based on their own perceptions. This causes the person to be devalued and socially excluded from society. From our domain research, we managed to uncover a few pointers on how chronic pain might lead to mental health issues. However, most of the solutions we found by focusing more on helping chronically ill people relieve their pain rather than increasing awareness for the general public. Throughout this semester, we hope to gain more insight on how we can raise awareness for people suffering from chronic pain. By allowing communities to develop empathy, we will be able to encourage chronically ill persons to have more confidence to talk about their conditions, as well as educate the non-sufferers on visualising the pain that chronically ill people are suffering, therefore reducing stigmatization and increasing empathy towards chronically ill people.
 
 ## Ideas And Concept
@@ -27,7 +27,8 @@ Sufferers Prototyping Screen
 
 ### User testing on marvel prototype
 We conducted user testing using marvel app and gathered the following feedback. The prototyping screen for the sufferers side and the non-sufferers side is inconsistent as we are putting more emphasise on the functionality rather than the aesthetic side of the prototype. We decided to get 1 person from the sufferer and the non-sufferers side to test to do a think-aloud test. After-which, we got them to answer a few questions.
-This is their feedback :
+
+**This is their feedback :**
 Sufferer 
 - Having the option to make their profile private because they might be sensitive when it comes sharing their pain to a stranger
 - Having a group function where both sufferers and non-sufferers to communicate together instead of waiting for their buddy to reply(Non-sufferers).
