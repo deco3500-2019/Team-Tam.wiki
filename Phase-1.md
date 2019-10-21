@@ -13,4 +13,4 @@ So the purpose of our app is to find out what mediums are most comfortable for s
 4. Do you have a medium that helps you cope with these feelings?
   - If so, what kind of medium do you use?
   - If not, why?
-5.If interviewee can’t think of anything to answer this question, based on what they have provided… “If we were to propose a solution that is able to <whatever the interviewee deem most comfortable> would you use it?”
+5. If interviewee can’t think of anything to answer this question, based on what they have provided… “If we were to propose a solution that is able to <whatever the interviewee deem most comfortable> would you use it?”
