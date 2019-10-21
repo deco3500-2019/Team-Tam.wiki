@@ -18,7 +18,7 @@ So the purpose of our app is to find out what mediums are most comfortable for s
 
 ## Interview Questions For Non-Sufferers Side
 <Main purpose: to find out what helps non-sufferers empathise with chronic pain sufferers>
-1. Have you ever encountered an incident when someone close to you needs to have special assistance?
+1.Have you ever encountered an incident when someone close to you needs to have special assistance?
   - If so, describe any incident where it happened, and how you feel about it.
 2. How about encountering an incident when that person is a stranger?
 3. Describe an incident where it happened, and how you feel about it.
