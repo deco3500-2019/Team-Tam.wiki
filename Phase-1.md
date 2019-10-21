@@ -1,5 +1,5 @@
 #Interview 
-- From this interview, we want to have an understanding of what 
+-From this interview, we want to have an understanding of what 
 So the purpose of our app is to find out what mediums are most comfortable for sufferers to use, in order to connect the medium to non-sufferers you know, so the non-sufferers can understand the sufferers’ struggles through the medium. 
 - Why they feel inclined/ less inclined to talk to all their friends or peers about their condition
 - How can we get non-sufferers to empathise and educate them about the sufferer's condition
