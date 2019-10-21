@@ -3,7 +3,7 @@ So the purpose of our app is to find out what mediums are most comfortable for s
 - Why they feel inclined/ less inclined to talk to all their friends or peers about their condition
 - How can we get non-sufferers to empathise and educate them about the sufferer's condition
 
-## Interview Questions 
+## Interview Questions For Sufferers Side
 <Main purpose: to find out what mediums are most comfortable for sufferers to use in terms of their emotional struggles> 
 
 1. What are some of the challenges you face in school because of your chronic pain?
@@ -14,3 +14,20 @@ So the purpose of our app is to find out what mediums are most comfortable for s
   - If so, what kind of medium do you use?
   - If not, why?
 5. If interviewee can’t think of anything to answer this question, based on what they have provided… “If we were to propose a solution that is able to <whatever the interviewee deem most comfortable> would you use it?”
+
+## Interview Questions For Non-Sufferers Side
+<Main purpose: to find out what helps non-sufferers empathise with chronic pain sufferers>
+1. Have you ever encountered an incident when someone close to you needs to have special assistance?
+- If so, describe any incident where it happened, and how you feel about it.
+2. How about encountering an incident when that person is a stranger?
+3. Describe an incident where it happened, and how you feel about it.
+4. What would you usually do in these kinds of situations?
+5. Can you relate to someone who is struggling with chronic pain?
+-  If so, are you able to describe the experience you have with someone who is struggling from chronic pain? 
+6. Do you know someone who is suffering from chronic pain?
+7. Describe your relationship with that person.
+8. How do you feel about them suffering from chronic pain?
+9. Have they ever opened up to you?
+10. How would you feel if they opened up about their chronic pain more?
+        
+
