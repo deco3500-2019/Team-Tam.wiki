@@ -5,7 +5,6 @@ So the purpose of our app is to find out what mediums are most comfortable for s
 
 ## Interview Questions For Sufferers Side
 <Main purpose: to find out what mediums are most comfortable for sufferers to use in terms of their emotional struggles> 
-
 1. What are some of the challenges you face in school because of your chronic pain?
 2. Are there any instances where you have been treated differently because of your condition?
    - If so, pick an instance you feel comfortable sharing about. (give context)
