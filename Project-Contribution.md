@@ -23,6 +23,7 @@
 - Frontend development for functional prototype
 - Contributions to wiki and Design Process Overview
 - Worked on marvel app for sufferers side 
+- Worked on drafting up the prototype for the non-sufferers and sufferers side
 
 
 ## Theodore Teo
