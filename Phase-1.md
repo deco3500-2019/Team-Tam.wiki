@@ -7,8 +7,8 @@ So the purpose of our app is to find out what mediums are most comfortable for s
 <Main purpose: to find out what mediums are most comfortable for sufferers to use in terms of their emotional struggles> 
 1. What are some of the challenges you face in school because of your chronic pain?<br>
 2. Are there any instances where you have been treated differently because of your condition?
-   - If so, pick an instance you feel comfortable sharing about. (give context)
-3. How did the incident make you feel?
+   - If so, pick an instance you feel comfortable sharing about. (give context)<br>
+3. How did the incident make you feel?<br>
 4. Do you have a medium that helps you cope with these feelings?
    - If so, what kind of medium do you use?
    - If not, why?
