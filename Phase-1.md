@@ -17,13 +17,13 @@ So the purpose of our app is to find out what mediums are most comfortable for s
 
 ## Interview Questions For Non-Sufferers Side
 <Main purpose: to find out what helps non-sufferers empathise with chronic pain sufferers> <br>
-1.Have you ever encountered an incident when someone close to you needs to have special assistance?
+1. Have you ever encountered an incident when someone close to you needs to have special assistance?<br>
   - If so, describe any incident where it happened, and how you feel about it.<br>
 2. How about encountering an incident when that person is a stranger? <br>
 3. Describe an incident where it happened, and how you feel about it. <br>
 4. What would you usually do in these kinds of situations? <br>
 5. Can you relate to someone who is struggling with chronic pain? <br>
-   -  If so, are you able to describe the experience you have with someone who is struggling from chronic pain? 
+   -  If so, are you able to describe the experience you have with someone who is struggling from chronic pain? <br>
 6. Do you know someone who is suffering from chronic pain?<br>
 7. Describe your relationship with that person.<br>
 8. How do you feel about them suffering from chronic pain? <br>
