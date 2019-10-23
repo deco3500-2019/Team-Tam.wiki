@@ -13,28 +13,3 @@ Studies suggested that some people may express their true selves more freely on 
 After doing thorough research, we decided to interview people who are currently struggling with chronic pain.  Based on the interviews, we found out that interviewees prefer either a wearable device or using an online platform. What struck us the most was when one of the interviewees said that it was embarrassing if people were to keep constantly checking her pain level. The interviewee stated that she prefers some privacy and it is better for her to share her information on an online platform. Upon further consideration, We decided to put more emphasis on the research and taking the feedback from the interviews. We choose to work on a mobile app instead.
 
 Interview Questions : https://github.com/deco3500-2019/Team-Tam/blob/master/Interview%20Questions.docx
-
-## Requirements Gathering
-We have created a prototype using the marvel app, our team proceeded to conduct user testing. The plan was to obtain feedback from the prototype and incorporate changes to our final design. We have created two prototypes, one for the sufferers and the other for the non-sufferers.
-
-Non-Sufferers Prototyping Screen
-
-![Non-Sufferers Prototype](https://imgur.com/0lORRNs.png)
-
-Sufferers Prototyping Screen 
-
-![Sufferers Prototype](https://imgur.com/mcXRgUX.png)
-
-### User testing on marvel prototype
-We conducted user testing using marvel app and gathered the following feedback. The prototyping screen for the sufferers side and the non-sufferers side is inconsistent as we are putting more emphasise on the functionality rather than the aesthetic side of the prototype. We decided to get 1 person from the sufferer and the non-sufferers side to test to do a think-aloud test. After-which, we got them to answer a few questions.
-
-**This is their feedback :**
-
-**Sufferer**
-- Having the option to make their profile private because they might be sensitive when it comes sharing their pain to a stranger
-- Having a group function where both sufferers and non-sufferers to communicate together instead of waiting for their buddy to reply(Non-sufferers).
-
-**Non-Sufferer**
-- Purpose of the prototype was unclear to the user
-- Narrowing it down for specific body parts for pain analysis or zooming it in so that it will be clearer for non-sufferers to view where the pain is. (Zooming in, Search Button)
-
