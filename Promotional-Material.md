@@ -1,4 +1,4 @@
-****# Project Summary 
+# Project Summary 
 The aim of our project is to assist people suffering from chronic pain to be seen and heard, as well as reduce stigma by raising awareness. Stigmatisation is defined as a process by which the reactions of a community disregard a person’s identity based on their own perceptions. This causes the person to be devalued and socially excluded from society. From our domain research, we managed to uncover a few pointers on how chronic pain might lead to mental health issues. However, most of the solutions we found by focusing more on helping chronically ill people relieve their pain rather than increasing awareness for the general public. Throughout this semester, we hope to gain more insight on how we can raise awareness for people suffering from chronic pain. By allowing communities to develop empathy, we will be able to encourage chronically ill persons to have more confidence to talk about their conditions, as well as educate the non-sufferers on visualising the pain that chronically ill people are suffering, therefore reducing stigmatization and increasing empathy towards chronically ill people.
 
 ## Ideas And Concept
@@ -13,3 +13,13 @@ Studies suggested that some people may express their true selves more freely on 
 After doing thorough research, we decided to interview people who are currently struggling with chronic pain.  Based on the interviews, we found out that interviewees prefer either a wearable device or using an online platform. What struck us the most was when one of the interviewees said that it was embarrassing if people were to keep constantly checking her pain level. The interviewee stated that she prefers some privacy and it is better for her to share her information on an online platform. Upon further consideration, We decided to put more emphasis on the research and taking the feedback from the interviews. We choose to work on a mobile app instead.
 
 Interview Questions : https://github.com/deco3500-2019/Team-Tam/blob/master/Interview%20Questions.docx
+
+## Prototype 
+Non-Sufferers Prototyping Screen
+
+![Non-Sufferers Prototype](https://imgur.com/0lORRNs.png)
+
+Sufferers Prototyping Screen 
+
+![Sufferers Prototype](https://imgur.com/mcXRgUX.png)
+
