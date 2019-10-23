@@ -1,4 +1,4 @@
-#Research 
+# Research 
 For phase 1, we did research on how chronic pains and mental health-related issues are connected. We found out that 38% of the people who are suffering from chronic pain tend to face stigma about one’s self which can be a contributing factor to mental illness. 
 
 From there, we research how internalised stigma can affect people suffering from chronic pain. As chronic pain is subjective and cannot be seen, experiences by the affected person are often invalidated. This lowers their self-esteem, making it tedious for them to share their pain experiences with others. 
@@ -38,7 +38,7 @@ So the purpose of our app is to find out what mediums are most comfortable for s
 9. Have they ever opened up to you?<br>
 10. How would you feel if they opened up about their chronic pain more? <br>
 
-##Interview Results 
+## Interview Results 
 Upon reflection, it seems that a device that is put on the table that indicates a level of pain for other people to see might not be a good idea, as sufferers might feel embarrassed about showing their pain so readily to people they don’t know that well. It would be better as an app and device so that they can show it if needed, especially since the app and device might not intrude on the sufferers’ privacy and might open the conversation between sufferers and non-sufferers within their own control.
 
 It also appears to not be a good idea to propose a diary, as non-sufferers who don’t care about chronic pain are unlikely to read it.
