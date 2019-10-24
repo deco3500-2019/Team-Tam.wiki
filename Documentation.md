@@ -29,6 +29,9 @@ Currently there is only one user for the web, it will assume the situation where
 The problem space was to bridge the relational gap between people who are suffering from chronic pain and the community around them so as better the mental health of chronic pain sufferers. 
 
 Chronic pains and mental health related issues are usually correlated. Studies have shown that 38% of people who are struggling with chronic pain face stigma about one’s self which is a major contributor to mental illness [1]. Self perceived stigma or Internalized Stigma is defined as “A process in the sociocultural context where it could be characterized by the negative feelings about oneself, maladaptive behavior, transformation of identity or endorsing stereotypes as a result of an individual’s experiences or negative social reactions because of their condition” [2]. Internalized stigma is part of a cycle, illustrated in **Figure 1**, which may cause sufferers to isolate themselves from the community or the community around them pushing them away due to their lack of understanding of the sufferers' condition.  
+
+<img width="340" alt="cycle" src="https://user-images.githubusercontent.com/22064347/67486614-b6e9dc00-f6af-11e9-8f4d-9be8e5b17b9f.png">
+
  
 ## Addressing the problem space  
 The team focused on breaking the cycle as depicted in **Figure 1** and identified two key parties: 
