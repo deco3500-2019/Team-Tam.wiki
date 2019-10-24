@@ -24,4 +24,4 @@ Sufferers Prototyping Screen
 ![Sufferers Prototype](https://imgur.com/mcXRgUX.png)
 
 ## Poster
-![Poster](https://imgur.com/cuTd9Ld.png)
+![Poster](https://imgur.com/NcsqdJZ.png)
