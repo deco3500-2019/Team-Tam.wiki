@@ -14,7 +14,6 @@
 ## Bayu Adisasmito
 - Preliminary Research earlier in the semester
 - Wrote Domain/Problem Space, Existing Solutions, Plan of Work, edited proposal
-- Backend php for functional prototype
 - Contributions to wiki and Design Process Overview
 
 ## Christine Duan Yu Xin
