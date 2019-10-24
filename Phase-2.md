@@ -2,11 +2,11 @@
 We went ahead and discuss on a team what we should have on the marvel app and came to a conclusion that we should have two separate screens. We decided to have a buddy system where 
 Prototyping Screen for sufferers
 - Having the option to select a specific area where the sufferer is feeling pain.
-- logging how the sufferer is feeling and sharing it with his/her buddy.
+- logging how the sufferer is feeling and sharing it with their buddy.
 
 Prototyping Screens for Non-sufferers 
-- Receive notification from sufferers stating that he/she is feeling the pain
-- Checking the log to see how his/her buddy is feeling
+- Receive notification from sufferers stating that they are feeling the pain
+- Checking the log to see how their buddy is feeling
 - Sending an encouraging message to check on how the sufferer is doing
 # Interview
 ## Interview Questions For Sufferers Side
