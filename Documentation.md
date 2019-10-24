@@ -50,6 +50,8 @@ The team, along with tutor Maddie, came up with a mind map that helped to solidi
 
 ![mindmap](https://user-images.githubusercontent.com/22064347/67464226-55f9de00-f686-11e9-91a1-1dade87dede6.jpg)
 
+Figure 2: Target Areas
+
 Research and interviews were done to cover the following areas -
 
 **Modes of sharing**
