@@ -43,6 +43,7 @@ We conducted user testing using the marvel app and gathered the following feedba
 **Sufferer**
 - Having the option to make their profile private because they might be sensitive when it comes sharing their pain to a stranger
 - Having a group function where both sufferers and non-sufferers to communicate together instead of waiting for their buddy to reply(Non-sufferers).
+- Having the option to post their logs privately or publicly.
 
 **Non-Sufferer**
 - Purpose of the prototype was unclear to the user
