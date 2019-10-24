@@ -32,6 +32,8 @@ Chronic pains and mental health related issues are usually correlated. Studies h
 
 <img width="340" alt="cycle" src="https://user-images.githubusercontent.com/22064347/67486614-b6e9dc00-f6af-11e9-8f4d-9be8e5b17b9f.png">
 
+Figure 1: Internalized Stigma Cycle
+
  
 ## Addressing the problem space  
 The team focused on breaking the cycle as depicted in **Figure 1** and identified two key parties: 
