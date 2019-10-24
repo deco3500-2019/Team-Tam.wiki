@@ -56,3 +56,6 @@ As per the previous iterations of prototypes, it solely focused on allowing suff
 
 The functional prototype took the form of a web application because the team wanted to produce a vertical prototype and showcase the above mentioned functionalities which are crucial to addressing the domain space. Even though it was not able to bring out other aspects such as detecting pain or instant messaging from the phone, the web application was friendlier in terms of resources needed and was still able to flesh out the core functionalities. 
 Screenshots of the functional prototype and feedback from short user sessions of the functional prototype can be found [here](https://github.com/deco3500-2019/Team-Tam/wiki/Phase-3). Link to the web applications is [here](https://s4505496-teamtam.uqcloud.net/).
+
+## References 
+*References are cited at the end of documentation WIKI [here](https://github.com/deco3500-2019/Team-Tam/wiki/Documentation) 
