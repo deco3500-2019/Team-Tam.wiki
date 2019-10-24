@@ -79,9 +79,21 @@ The team started off with a sketch design followed by a click through prototype 
 
 After the development of the prototype, it was tested with both stake-holders (sufferers and non-sufferers). Screenshots of the prototype, interview questions and results can be found [here](https://github.com/deco3500-2019/Team-Tam/wiki/Phase-2).
 
-## Phase 3 - Research and Interviews
+## Phase 3 - Final Prototype 
 
- 
+Based on the feedback received from the user testing session, changes were made to the interface of the final prototype to make the application more intuitive and more usable. Primary changes were :
+
+- Option to post journals publicly or keeping it anonymous for the sufferers and as 
+
+- Sending pre-assigned emojis instead of sending messages to prevent sensitive texts that might affect the sufferers. 
+
+It was at this point where the team adopted and incorporated a more microblogging approach to the application. A research on the topic of micro blogging has argued that microblogging is effective at broadcasting events or thoughts. Microblogging is also a common platform used to release emotional stress and the research suggested that people who are socially anxious find it easier to express themselves on a social platform[5]. Even though the initial concept of journaling/reflection is not too far off from the idea of microblogging, the team incorporated aspects such as being able to send "reacts" as a response to posts. 
+
+As per the previous iterations of prototypes, it solely focused on allowing sufferers to be able to identify and reflection on their pain, option to post this reflection public or for private viewing and encouraging communication between non-suffers and sufferers. 
+
+The final prototype took the form of a web application because the team wanted to produce a vertical prototype and showcase the above mentioned functionalities which are crucial to addressing the domain space. Even though it was not able to bring out other aspects such as detecting pain or instant messaging from the phone, the web application was friendlier in terms of resources needed and was still able to flesh out the core functionalities. 
+Screenshots of the final prototype can be found [here](https://github.com/deco3500-2019/Team-Tam/wiki/Phase-3).  
+
 # Team contribution
 
 ## Jowin Yien
