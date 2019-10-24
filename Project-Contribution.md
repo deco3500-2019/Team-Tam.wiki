@@ -10,6 +10,7 @@
 - Worked on the marvel app for sufferers side 
 - Worked on refining the poster
 - Making sure that everything is on point before submission
+- User testing for finalization of the prototype
 
 ## Bayu Adisasmito
 - Preliminary Research earlier in the semester
@@ -23,6 +24,7 @@
 - Contributions to wiki and Design Process Overview
 - Worked on marvel app for sufferers side 
 - Worked on drafting up the prototype for the non-sufferers and sufferers side
+- User testing for finalization of the prototype
 
 
 ## Theodore Teo
