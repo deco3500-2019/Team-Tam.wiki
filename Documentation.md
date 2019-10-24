@@ -151,3 +151,10 @@ Another aspect of the application that could be explored is implement ways that 
 - User testing for functional prototype
 
 # References 
+[1]	O. C. Waugh, D. G. Byrne, and M. K. Nicholas, “Internalized Stigma in People Living With Chronic Pain,” J. Pain, vol. 15, no. 5, pp. 550.e1-550.e10, May 2014.
+[2]	“Correlates and consequences of internalized stigma for people living with mental illness: A systematic review and meta-analysis | Elsevier Enhanced Reader.” [Online]. Available: https://reader.elsevier.com/reader/sd/pii/S0277953610006945?token=375AB9B52AC13D599A6D5DB5DA4DA9417E728A8424C0893C4B453904A5B3157919F73D7C7032F27E2F2B4427EB14677D. [Accessed: 04-Sep-2019].
+[3]	“Creating Safe Spaces for Communication | Beyond Intractability.” [Online]. Available: https://www.beyondintractability.org/essay/safe_spaces. [Accessed: 17-Sep-2019].
+[4]	“Wearable Wrist Sensors Enable Detection of Stress, Seizures, and Pain > Premier Research,” Premier Research, 02-Jun-2017. [Online]. Available: https://premier-research.com/perspectives-wearable-wrist-sensors-detection-stress-seizures-pain/. [Accessed: 18-Sep-2019].
+[5]	P. Manney, “Empathy in the Time of Technology: How Storytelling is the Key to Empathy,” J. Evol. Technol., vol. 19, no. 1, pp. 51–61, 2008.
+[6]	D. Zhao and M. B. Rosson, “How and why people Twitter: the role that micro-blogging plays in informal communication at work,” in Proceedinfs of the ACM 2009 international conference on Supporting group work - GROUP ’09, Sanibel Island, Florida, USA, 2009, p. 243.
+
