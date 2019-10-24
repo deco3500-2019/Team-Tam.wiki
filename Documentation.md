@@ -3,7 +3,7 @@
 ![Poster](https://imgur.com/NcsqdJZ.png)
 
 # Prototype 
-The following is the link to the final prototype 
+The following is the link to the functional prototype 
 - https://s4505496-teamtam.uqcloud.net
 
 Currently there is only one user for the web, it will assume the situation where a wearable has detect pain and invited the user to log their pain. The walkthrough is as such: 
@@ -53,7 +53,7 @@ Interviews were conducted with both suffers to find out which mediums are most c
 
 **Safe environment for sharing** 
 
-In order to bridge the relational gap between sufferers and non sufferers, there was a need for sufferers to be able to communicate their emotions in an safe environment. Some key insights were drawn from an article titled *Creating Safe Spaces*. In order to facilitate a safe environment, the following must be done [3]: 	
+In order to bridge the relational gap between sufferers and non-sufferers, there was a need for sufferers to be able to communicate their emotions in an safe environment. Some key insights were drawn from an article titled *Creating Safe Spaces*. In order to facilitate a safe environment, the following must be done [3]: 	
 
 - It must be done voluntarily and not to be coerced into taking part in the conversation
 - There must be an equal balance of conversation which would often need a mediator/facilitator 
@@ -75,13 +75,13 @@ The team started off with a sketch design followed by a click through prototype 
 
 - (1) Application invites the sufferer to pinpoint areas where they are feeling pain and the option to share how they feel about the pain.   
 
-- (2) A non sufferer is notified of the pain if the sufferer choose to share it. The non sufferer is able to send an encouraging text to the person. 
+- (2) A non-sufferer is notified of the pain if the sufferer choose to share it. The non-sufferer is able to send an encouraging text to the person. 
 
 After the development of the prototype, it was tested with both stake-holders (sufferers and non-sufferers). Screenshots of the prototype, interview questions and results can be found [here](https://github.com/deco3500-2019/Team-Tam/wiki/Phase-2).
 
-## Phase 3 - Final Prototype 
+## Phase 3 - Functional Prototype 
 
-Based on the feedback received from the user testing session, changes were made to the interface of the final prototype to make the application more intuitive and more usable. Primary changes were :
+Based on the feedback received from the user testing session, changes were made to the interface of the functional prototype to make the application more intuitive and more usable. Primary changes were :
 
 - Option to post journals publicly or keeping it anonymous for the sufferers and as 
 
@@ -91,11 +91,11 @@ It was at this point where the team adopted and incorporated a more microbloggin
 
 As per the previous iterations of prototypes, it solely focused on allowing sufferers to be able to identify and reflection on their pain, option to post this reflection public or for private viewing and encouraging communication between non-suffers and sufferers. 
 
-The final prototype took the form of a web application because the team wanted to produce a vertical prototype and showcase the above mentioned functionalities which are crucial to addressing the domain space. Even though it was not able to bring out other aspects such as detecting pain or instant messaging from the phone, the web application was friendlier in terms of resources needed and was still able to flesh out the core functionalities. 
-Screenshots of the final prototype and feedback from short user sessions of the final prototype can be found [here](https://github.com/deco3500-2019/Team-Tam/wiki/Phase-3). Link to the web applications is [here](https://s4505496-teamtam.uqcloud.net/).
+The functional prototype took the form of a web application because the team wanted to produce a vertical prototype and showcase the above mentioned functionalities which are crucial to addressing the domain space. Even though it was not able to bring out other aspects such as detecting pain or instant messaging from the phone, the web application was friendlier in terms of resources needed and was still able to flesh out the core functionalities. 
+Screenshots of the functional prototype and feedback from short user sessions of the functional prototype can be found [here](https://github.com/deco3500-2019/Team-Tam/wiki/Phase-3). Link to the web applications is [here](https://s4505496-teamtam.uqcloud.net/).
 
 ## Future work 
-As the final prototype is only a vertical prototype, there is a need to test the entire system as a whole. Currently, only (1) was implemented in the prototype: 
+As the functional prototype is only a vertical prototype, there is a need to test the entire system as a whole. Currently, only (1) was implemented in the prototype: 
 
 - (1) Pain detected through the wearable  
 - (2) Sufferers goes through the application as per the prototype design 
@@ -103,54 +103,47 @@ As the final prototype is only a vertical prototype, there is a need to test the
 
 Another major thing to work on would be incorporating this application onto mobile platforms for the convenience of users. The application is currently deployed as a web application and requires a user to use the application effectively on a desktop. Even though the application can be viewed on a mobile device, the performance and aesthetic is significantly degraded. 
 
+Based on the feedback from users, there are also changes needed to increase the impact and invoke a higher level of empathy. This can be done through incorporating the affected regions of the body map alongside the sufferer's reaction so non-sufferers are able to better visualize their pain. The increase of representative content being displayed such as period or level of discomfort will also increase the impact. 
+
+Another aspect of the application that could be explored is implement ways that non-sufferers could assist the sufferers based on their reflection, allowing for deeper relationships to be forged. 
 
 # Team contribution
 
 ## Jowin Yien
 - Team Leader
-- Contributed to the team contract
-- Preliminary Research earlier in the semester
-- Wrote Domain/Problem Space, Existing Solutions, Plan of Work, edited proposal
-- Front and backend for functional prototype
-- Contributions to wiki and Design Process Overview
-- Worked on the marvel app for sufferers side 
-- Worked on refining the poster
-- Making sure that everything is on point before submission
-- User testing for finalization of the prototype
+- Crafted the team contract
+- Assisted in the preliminary research 
+- Crafted the project proposal 
+- Front and back end for functional prototype
+- GitHub WIKI documentation  
+- Refining of the poster 
+- User testing for functional prototype
 
 ## Bayu Adisasmito
-- Preliminary Research earlier in the semester
-- Wrote Domain/Problem Space, Existing Solutions, Plan of Work, edited proposal
-- Contributions to wiki and Design Process Overview
+- Assisted in the preliminary research 
+- Assisted in project proposal
 
 ## Christine Duan Yu Xin
-- Preliminary Research earlier in the semester
-- Wrote Domain/Problem Space, Existing Solutions, Plan of Work, edited proposal
-- Frontend development for functional prototype
-- Contributions to wiki and Design Process Overview
-- Worked on marvel app for sufferers side 
-- Worked on drafting up the prototype for the non-sufferers and sufferers side
-- User testing for finalization of the prototype
-
+- Assisted in preliminary research earlier in the semester
+- Assisted in project proposal 
+- Initial project concepts and designs
+- Front end development for functional prototype
+- Designed the marvel app for sufferers 
 
 ## Theodore Teo
-- Preliminary Research earlier in the semester
-- Wrote Domain/Problem Space, Existing Solutions, Plan of Work, edited proposal
-- Front and backend for functional prototype
-- Contributions to wiki and Design Process Overview
-- Worked on marvel app for non-sufferers side 
-- Interview both sufferers and non-sufferers to gain feedback for the prototype
+- Assisted in preliminary research 
+- Assisted in project proposal 
+- Designed the marvel app for non-sufferers 
+- Conducted interviews and recording findings
 - Worked on the poster
-
 
 ## Sean Lim Han Ming
-- Preliminary Research earlier in the semester
-- Wrote Domain/Problem Space, Existing Solutions, Plan of Work, edited proposal
-- Front and backend for functional prototype
-- Contributions to wiki and Design Process Overview
-- Worked on marvel app for non-sufferers side 
+- Assisted in preliminary research 
+- Assisted in project proposal 
+- GitHub WIKI documentation  
+- Designed the marvel app for non-sufferers 
 - Worked on the poster
 - User testing for the marvel app
-- User testing for finalization of the prototype
+- User testing for functional prototype
 
 # References 
