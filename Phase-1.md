@@ -1,15 +1,7 @@
-# Research 
-For phase 1, we did research on how chronic pains and mental health-related issues are connected. We found out that 38% of the people who are suffering from chronic pain tend to face stigma about one’s self which can be a contributing factor to mental illness. 
-
-From there, we research how internalised stigma can affect people suffering from chronic pain. As chronic pain is subjective and cannot be seen, experiences by the affected person are often invalidated. This lowers their self-esteem, making it tedious for them to share their pain experiences with others. 
-
-We decided to choose a target audience (aged 18-25), due to the fact that old aged people or the elderly are commonly tied with chronic pain while young adults are seen active and free from persistent pain. By focusing on two key parties, people suffering from chronic pain and the non-sufferers. We find that people suffering from chronic pain need encouragement to open up about their struggles as well as raising awareness for the non-sufferers. Therefore, we have decided to interview both parties to explore ways on how we can help unaffected experience chronic pain physically or make chronic pain visible so as to increase awareness and empathy for such conditions.
-
-
 # Interview
-So the purpose of our app is to find out what mediums are most comfortable for sufferers to use, in order to connect the medium to non-sufferers you know, so the non-sufferers can understand the sufferers’ struggles through the medium. 
+The purpose of our application is to find out what mediums are most comfortable for sufferers to use, in order to connect the medium to non-sufferers they know, so the non-sufferers can understand the sufferers’ struggles through the medium. 
 - Why they feel inclined/ less inclined to talk to all their friends or peers about their condition
-- How can we get non-sufferers to empathise and educate them about the sufferer's condition
+- How can we get non-sufferers to empathize and educate them about the sufferer's condition
 
 ## Interview Questions For Sufferers Side
 <Main purpose: to find out what mediums are most comfortable for sufferers to use in terms of their emotional struggles> 
