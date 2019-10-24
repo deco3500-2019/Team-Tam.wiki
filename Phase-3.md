@@ -7,7 +7,7 @@ We tested a total of four people and all of the users said that there was some i
 ##Future Implementation
 More features can be added to improve the overall functionality of PainBlog in future. After gathering all the feedback and data from user testing and research. We feel like there is a need to work on getting the non-sufferers to empathise more as well as getting the sufferers to feel that it is safe to use this platform to share their pain experiences. 
 
-These will be our future plans :
+### Future Plans
 Sufferers Side :
 - Showing the level of pain on a scale of 1-10
 - Timeline where sufferers experience the most discomfort
