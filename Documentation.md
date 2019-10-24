@@ -92,7 +92,17 @@ It was at this point where the team adopted and incorporated a more microbloggin
 As per the previous iterations of prototypes, it solely focused on allowing sufferers to be able to identify and reflection on their pain, option to post this reflection public or for private viewing and encouraging communication between non-suffers and sufferers. 
 
 The final prototype took the form of a web application because the team wanted to produce a vertical prototype and showcase the above mentioned functionalities which are crucial to addressing the domain space. Even though it was not able to bring out other aspects such as detecting pain or instant messaging from the phone, the web application was friendlier in terms of resources needed and was still able to flesh out the core functionalities. 
-Screenshots of the final prototype can be found [here](https://github.com/deco3500-2019/Team-Tam/wiki/Phase-3).  
+Screenshots of the final prototype and feedback from short user sessions of the final prototype can be found [here](https://github.com/deco3500-2019/Team-Tam/wiki/Phase-3). Link to the web applications is [here](https://s4505496-teamtam.uqcloud.net/).
+
+## Future work 
+As the final prototype is only a vertical prototype, there is a need to test the entire system as a whole. Currently, only (1) was implemented in the prototype: 
+
+- (1) Pain detected through the wearable  
+- (2) Sufferers goes through the application as per the prototype design 
+- (3) Non-sufferers able interact with non-sufferers with their mobile 
+
+Another major thing to work on would be incorporating this application onto mobile platforms for the convenience of users. 
+
 
 # Team contribution
 
