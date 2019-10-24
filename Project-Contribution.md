@@ -35,7 +35,7 @@
 - Worked on marvel app for non-sufferers side 
 - Interview both sufferers and non-sufferers to gain feedback for the prototype
 - Worked on the poster
-- User testing for finalization of the prototype
+
 
 ## Sean Lim Han Ming
 - Preliminary Research earlier in the semester
