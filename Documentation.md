@@ -101,7 +101,7 @@ As the final prototype is only a vertical prototype, there is a need to test the
 - (2) Sufferers goes through the application as per the prototype design 
 - (3) Non-sufferers able interact with non-sufferers with their mobile 
 
-Another major thing to work on would be incorporating this application onto mobile platforms for the convenience of users. 
+Another major thing to work on would be incorporating this application onto mobile platforms for the convenience of users. The application is currently deployed as a web application and requires a user to use the application effectively on a desktop. Even though the application can be viewed on a mobile device, the performance and aesthetic is significantly degraded. 
 
 
 # Team contribution
