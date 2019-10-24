@@ -50,8 +50,6 @@ We conducted user testing using the marvel app and gathered the following feedba
 - Narrowing it down for specific body parts for pain analysis or zooming it in so that it will be clearer for non-sufferers to view where the pain is. (Zooming in, Search Button)
 - Sending emojis to sufferers instead of text, to prevent them from sending harmful text messages.
 
-## Changes
-Based on the feedback received, we made the necessary changes to the interface to make the app more intuitive and more usable. The primary changes were having the option to post their logs publicly or keeping it anonymous for the sufferers and as well as sending emojis instead of sending messages to prevent sensitive texts that might affect the sufferers. Besides gathering feedback from interviews, we did more research on micro-blogging and found out that micro-Blogging is good at broadcasting things, it was noted this platform is using for releasing emotional stress. Broadcasting simply makes it easier to reach out to a lot of people. Researchers suggested that people who are socially anxious find it easier to express themselves on a social platform. Upon further consideration, We decided to put more emphasis on the research and taking the feedback from the interviews. We choose to work on a mobile app for our finalize product. 
 
 
 
