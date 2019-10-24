@@ -1,14 +1,14 @@
 # PainBlog 
 ![image 1](https://imgur.com/DgWGJwf.png) 
-
+<br>
 ![image 2](https://imgur.com/fwNz1ko.png) 
-
+<br>
 ![image 3](https://imgur.com/dznxCvy.png) 
-
+<br>
 ![image 4](https://imgur.com/guZpjuA.png)
-
+<br>
 ![image 5](https://imgur.com/QsOcd3g.png)
-
+<br>
 
 After obtaining feedback from user testing, one of the interviewees suggested that they prefer if they can choose to share their logs publicly or privately. Therefore for our final design, we have decided to create a website where it allows sufferers to choose the specific regions where they are feeling pain at the moment and they can have the option to post their log publicly or anonymously. Non-sufferers will be able to view the sufferer’s log if the sufferers choose to share their log publicly. They will also have the option to send a heart or smiles to the sufferers.
 
